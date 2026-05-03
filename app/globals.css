@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --onyx: #141418;
+  --slate: #1E1E28;
+  --bone: #FAF8F4;
+  --coral: #F97316;
+  --pink: #EC4899;
+  --yes: #00B35A;
+  --no: #E0345A;
+  --amber: #FBBF24;
+  --purple: #9333EA;
+  --grad: linear-gradient(135deg, #F97316, #EC4899);
+  --text: #F1F0EE;
+  --muted: #8B8A99;
+  --border: rgba(255,255,255,0.08);
+  --font: 'Inter', 'Geist', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'Geist Mono', monospace;
+}
+
+html { font-size: 16px; }
+body {
+  background: var(--onyx);
+  color: var(--text);
+  font-family: var(--font);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--coral); color: #fff; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--slate); }
+::-webkit-scrollbar-thumb { background: rgba(249,115,22,0.4); border-radius: 3px; }
